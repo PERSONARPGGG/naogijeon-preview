@@ -1,0 +1,1 @@
+var e={area:null};export{e as t};

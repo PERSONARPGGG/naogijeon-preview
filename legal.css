@@ -1,0 +1,4 @@
+body { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; font: 15px/1.65 system-ui, sans-serif; color: #1c1e21; background: #fff; word-break: keep-all; }
+h1 { font-size: 20px; } h2 { margin-top: 28px; font-size: 16px; }
+a { color: #1b64da; } li { margin-bottom: 6px; } .sub { color: #6b7076; font-size: 13px; }
+@media (prefers-color-scheme: dark) { body { color: #e8e9ea; background: #17181a; } a { color: #7aa8f5; } .sub { color: #9aa0a6; } }
